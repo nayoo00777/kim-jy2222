@@ -1,0 +1,10 @@
+{
+  "name": "Remix giftedu 1",
+  "description": "A 3D animated sphere with colorful, glowing, moving blocks and an RGB split glitch aesthetic. 컴퓨터에서 나오는 소리에 반응하게 해줘\n",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
